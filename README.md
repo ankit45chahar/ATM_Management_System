@@ -43,3 +43,9 @@ The system is divided into four distinct modules, each handling specific operati
 	• Sorting: Allows users to sort their bank statement by Date or Amount.
 	• Searching: Enables users to look up past activities instantly by Transaction ID or Transaction Type (Deposit/Withdrawal).
 
+
+
+
+
+
+
